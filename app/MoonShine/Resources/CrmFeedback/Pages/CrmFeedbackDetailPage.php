@@ -12,6 +12,7 @@ use MoonShine\Support\ListOf;
 use MoonShine\UI\Components\Table\TableBuilder;
 use MoonShine\UI\Fields\ID;
 use MoonShine\UI\Fields\Text;
+use MoonShine\UI\Fields\Textarea;
 use Throwable;
 
 /**
@@ -30,9 +31,10 @@ class CrmFeedbackDetailPage extends DetailPage
             Text::make('city'),
             Text::make('email'),
             Text::make('phone'),
-            Text::make('content'),
+            Textarea::make('message'),
             Text::make('image'),
-            Text::make('prompt'),
+            Text::make('site'),
+            Textarea::make('prompt'),
             Text::make('source'),
 
             Text::make('created_at'),

@@ -27,13 +27,16 @@ class StoreCrmFeedbackRequest extends FormRequest
             'name' => 'string|required',
             'city' => 'string|required',
             'email' => 'string|nullable',
-            'phone' => 'string|nullable',
-            'content' => 'string|nullable',
-            'image' => 'file|nullable',
+            'phone' => 'string|required',
+            'message' => 'string|required',
+            'image' => 'string|nullable',
+            'pdf' => 'string|nullable',
+            'site' => 'string|required',
             'prompt' => 'string|nullable',
             'source' => 'integer|nullable',
         ];
     }
+
 
     public function dto(): DtoCrmFeedback
     {
@@ -42,8 +45,10 @@ class StoreCrmFeedbackRequest extends FormRequest
             city: $this->get('city'),
             email: $this->get('email'),
             phone: $this->get('phone'),
-            content: $this->get('content'),
-            image: $this->file('image'),
+            message: $this->get('message'),
+            image: $this->get('image'),
+            pdf: $this->get('pdf'),
+            site: $this->get('site'),
             prompt: $this->get('prompt'),
             source: $this->integer('source'),
         );

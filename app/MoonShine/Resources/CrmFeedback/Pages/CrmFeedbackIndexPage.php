@@ -14,6 +14,7 @@ use MoonShine\UI\Components\Metrics\Wrapped\Metric;
 use MoonShine\UI\Components\Table\TableBuilder;
 use MoonShine\UI\Fields\ID;
 use MoonShine\UI\Fields\Text;
+use MoonShine\UI\Fields\Textarea;
 use Throwable;
 
 /**
@@ -33,6 +34,8 @@ class CrmFeedbackIndexPage extends IndexPage
             Text::make('name'),
             Text::make('city'),
             Text::make('email'),
+            Text::make('phone'),
+            Text::make('site'),
 
             Text::make('created_at'),
             Text::make('updated_at'),

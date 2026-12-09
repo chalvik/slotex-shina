@@ -11,9 +11,11 @@ class CrmFeedback extends Model
         'city',
         'email',
         'phone',
-        'content',
+        'message',
         'image',
+        'pdf',
+        'site',
         'prompt',
-        'source',
+        'source'
     ];
 }

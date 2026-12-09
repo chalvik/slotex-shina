@@ -14,10 +14,12 @@ class CrmFeedbackService
             'city' => $dto->city,
             'email' => $dto->email,
             'phone' => $dto->phone,
-            'content' => $dto->content,
-            'image' => null, // $dto->image,
+            'message' => $dto->message,
+            'image' => $dto->image,
+            'pdf' => $dto->pdf,
+            'site' => $dto->site,
             'prompt' => $dto->prompt,
-            'source' => $dto->source,
+            'source' => $dto->source ?? 0,
         ]);
     }
 }

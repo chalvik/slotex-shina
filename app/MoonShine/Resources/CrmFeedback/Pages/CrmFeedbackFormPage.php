@@ -15,6 +15,7 @@ use MoonShine\UI\Components\FormBuilder;
 use MoonShine\UI\Components\Layout\Box;
 use MoonShine\UI\Fields\ID;
 use MoonShine\UI\Fields\Text;
+use MoonShine\UI\Fields\Textarea;
 use Throwable;
 
 /**
@@ -30,14 +31,15 @@ class CrmFeedbackFormPage extends FormPage
         return [
             Box::make([
                 ID::make(),
-                Text::make('name'),
-                Text::make('city'),
-                Text::make('email'),
-                Text::make('phone'),
-                Text::make('content'),
+                Text::make('name')->required(),
+                Text::make('city')->required(),
+                Text::make('email')->required(),
+                Text::make('phone')->required(),
+                Textarea::make('message')->required(),
                 Text::make('image'),
-                Text::make('prompt'),
-                Text::make('source'),
+                Text::make('site'),
+                Textarea::make('prompt'),
+                Text::make('source')->required()->default(0),
             ]),
         ];
     }

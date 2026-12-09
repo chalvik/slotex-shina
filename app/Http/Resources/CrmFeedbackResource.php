@@ -19,6 +19,11 @@ class CrmFeedbackResource extends JsonResource
             'city' => $this->city,
             'email' => $this->email,
             'phone' => $this->phone,
+            'message' => $this->message,
+            'image' => $this->image,
+            'pdf' => $this->pdf,
+            'site' => $this->site,
+            'prompt' => $this->prompt,
         ];
     }
 }
