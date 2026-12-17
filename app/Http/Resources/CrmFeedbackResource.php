@@ -15,6 +15,7 @@ class CrmFeedbackResource extends JsonResource
     public function toArray(Request $request): array
     {
         return [
+            'id' => $this->id,
             'name' => $this->name,
             'city' => $this->city,
             'email' => $this->email,
@@ -24,6 +25,7 @@ class CrmFeedbackResource extends JsonResource
             'pdf' => $this->pdf,
             'site' => $this->site,
             'prompt' => $this->prompt,
+            'source' => $this->source,
         ];
     }
 }
